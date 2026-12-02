@@ -1,0 +1,23 @@
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #16240f;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+#field {
+  display: block;
+  width: 100vw;
+  height: auto;
+  max-height: 100vh;
+  cursor: pointer;
+  user-select: none;
+  -webkit-user-select: none;
+}
